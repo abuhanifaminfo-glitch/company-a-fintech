@@ -81,4 +81,4 @@ This project demonstrates:
 ## 10. Disclaimer
 
 This is an educational demonstration project.
-It does not process real financial transactions or store real customer banking information.
+
